@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Zayka Hotel Bistro",
+  "description": "A vibrant digital ordering experience for Zayka Bistro inside the hotel lobby, serving hot chaat, noodles, and authentic Indian sweets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
